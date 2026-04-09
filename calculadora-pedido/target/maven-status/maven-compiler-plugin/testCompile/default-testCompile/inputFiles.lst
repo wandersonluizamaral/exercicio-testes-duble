@@ -1,5 +1,10 @@
 /workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/AppTest.java
 /workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/CalculadoraDePedido.java
 /workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/CalculadoraDePedidoTest.java
+/workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/Cliente.java
+/workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/IConta.java
 /workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/IMotorDesconto.java
 /workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/IPedido.java
+/workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/IRegistradora.java
+/workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/ProcessadorDeCompra.java
+/workspaces/exercicio-testes-duble/calculadora-pedido/src/test/java/com/exercicio/ProcessadorDeCompraTest.java

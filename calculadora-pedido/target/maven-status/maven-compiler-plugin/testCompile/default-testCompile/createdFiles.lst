@@ -1,5 +1,10 @@
+com/exercicio/ProcessadorDeCompra.class
+com/exercicio/IRegistradora.class
 IPedido.class
 CalculadoraDePedidoTest.class
-IMotorDesconto.class
 com/exercicio/AppTest.class
+com/exercicio/IConta.class
+com/exercicio/Cliente.class
+com/exercicio/ProcessadorDeCompraTest.class
+IMotorDesconto.class
 CalculadoraDePedido.class
